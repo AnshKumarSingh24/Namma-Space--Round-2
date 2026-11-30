@@ -20,8 +20,3 @@ js/app.js         # scene, controls, navigation, minimap, tour
 Just open `index.html` in a browser (needs internet for the three.js CDN), or serve the folder:
 OPEN INDEX 
 
-## Deploy on GitHub Pages
-1. Push this folder to a GitHub repo.
-2. Repo **Settings → Pages → Deploy from a branch → `main` / root**.
-3. Your site will be live at `https://<username>.github.io/<repo>/`.
-
