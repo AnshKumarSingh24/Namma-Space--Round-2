@@ -18,22 +18,10 @@ js/app.js         # scene, controls, navigation, minimap, tour
 
 ## Run locally
 Just open `index.html` in a browser (needs internet for the three.js CDN), or serve the folder:
-```
-python3 -m http.server 8000
-```
-then visit http://localhost:8000
+OPEN INDEX 
 
 ## Deploy on GitHub Pages
 1. Push this folder to a GitHub repo.
 2. Repo **Settings → Pages → Deploy from a branch → `main` / root**.
 3. Your site will be live at `https://<username>.github.io/<repo>/`.
 
-## Push to GitHub
-```
-git init
-git add .
-git commit -m "Initial commit: hostel room 1107 walkthrough"
-git branch -M main
-git remote add origin https://github.com/<username>/<repo>.git
-git push -u origin main
-```
